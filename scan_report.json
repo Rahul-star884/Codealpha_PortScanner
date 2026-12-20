@@ -1,0 +1,26 @@
+{
+  "target": "127.0.0.1",
+  "scanned_at": "2026-12-20T08:54:41.324612+00:00",
+  "results": [
+    {
+      "port": 22,
+      "state": "closed"
+    },
+    {
+      "port": 80,
+      "state": "closed"
+    },
+    {
+      "port": 443,
+      "state": "closed"
+    },
+    {
+      "port": 8000,
+      "state": "closed"
+    },
+    {
+      "port": 8080,
+      "state": "closed"
+    }
+  ]
+}
